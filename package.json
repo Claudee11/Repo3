@@ -1,0 +1,16 @@
+{
+  "name": "pocket-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"require('node:fs').cpSync('public', 'dist', { recursive: true })\"",
+    "test": "node --test",
+    "lint": "eslint .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "eslint": "10.17.0",
+    "prettier": "3.10.3"
+  }
+}

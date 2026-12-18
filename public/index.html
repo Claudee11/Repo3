@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eeede4" />
+    <title>Pocket calculator</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main class="instrument">
+      <header class="heading">
+        <p class="eyebrow"><span aria-hidden="true"></span> DESK TOOLS / 01</p>
+        <h1>Pocket calculator</h1>
+      </header>
+      <section class="calculator" aria-label="Calculator">
+        <div class="screen">
+          <div class="screen-top">
+            <span>DISPLAY</span>
+            <span id="expression"></span>
+          </div>
+          <output id="result" aria-label="Calculator result">0</output>
+        </div>
+        <div class="keypad">
+          <button
+            type="button"
+            class="utility"
+            data-key="clear"
+            aria-label="Clear"
+          >
+            AC
+          </button>
+          <button
+            type="button"
+            class="utility"
+            data-key="sign"
+            aria-label="Change sign"
+          >
+            ±
+          </button>
+          <button
+            type="button"
+            class="utility"
+            data-key="delete"
+            aria-label="Backspace"
+          >
+            ⌫
+          </button>
+          <button
+            type="button"
+            class="operator"
+            data-key="/"
+            aria-label="Divide"
+          >
+            ÷
+          </button>
+          <button type="button" data-key="7">7</button>
+          <button type="button" data-key="8">8</button>
+          <button type="button" data-key="9">9</button>
+          <button
+            type="button"
+            class="operator"
+            data-key="*"
+            aria-label="Multiply"
+          >
+            ×
+          </button>
+          <button type="button" data-key="4">4</button>
+          <button type="button" data-key="5">5</button>
+          <button type="button" data-key="6">6</button>
+          <button
+            type="button"
+            class="operator"
+            data-key="-"
+            aria-label="Subtract"
+          >
+            −
+          </button>
+          <button type="button" data-key="1">1</button>
+          <button type="button" data-key="2">2</button>
+          <button type="button" data-key="3">3</button>
+          <button type="button" class="operator" data-key="+" aria-label="Add">
+            +
+          </button>
+          <button type="button" class="wide" data-key="0">0</button>
+          <button type="button" data-key="." aria-label="Decimal point">
+            .
+          </button>
+          <button type="button" class="equals" data-key="=" aria-label="Equals">
+            =
+          </button>
+        </div>
+      </section>
+      <footer>
+        Keyboard ready <span aria-hidden="true">·</span> Enter to solve
+        <span aria-hidden="true">·</span> Esc to clear
+      </footer>
+    </main>
+  </body>
+</html>
